@@ -6,3 +6,4 @@ Class designing
 * Famiglia 
 * Prenotazioni
 * Questionario
+* Stanze
