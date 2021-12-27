@@ -1,7 +1,7 @@
-Vacanza
-Gite
-College
-Attività
-Famiglia 
-Prenotazioni
-Questionario
+* Vacanza
+* Gite
+* College
+* Attività
+* Famiglia 
+* Prenotazioni
+* Questionario
