@@ -1,9 +1,9 @@
 Class designing
-* Vacanza
-* Gite
-* College
-* Attività
-* Famiglia 
-* Prenotazioni
-* Questionario
-* Stanze
+* Vacanza ✓
+* Gite ✓
+* College ✓
+* Attività ✓
+* Famiglia  ✓
+* Prenotazioni ✓
+* Questionario ✓
+* Stanze ✓
