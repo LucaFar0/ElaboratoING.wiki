@@ -11,3 +11,17 @@ CREATE TABLE Ragazzo (
     PRIMARY KEY (Personafk),
     FOREIGN KEY (Personafk) REFERENCES Persona(Cf)
 );
+
+
+
+
+CREATE TABLE Famiglia (
+	NrComponenti  varchar(255) NOT NULL,
+	Animali  boolean NOT NULL,
+	NrCamere varchar(255) NOT NULL,
+	NrBagni varchar(255) NOT NULL,
+	Distanza varchar(255) NOT NULL,
+	Famfk varchar(255) NOT NULL,
+    PRIMARY KEY (Famfk),
+    FOREIGN KEY (Famfk) REFERENCES CapoFamiglia(Personafk ), Vacanza(Codice)
+);
