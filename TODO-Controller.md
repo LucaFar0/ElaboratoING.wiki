@@ -6,4 +6,6 @@ Class Designing
 * Vacanze passate resp ✓
 * Prenotazione ✓
 
-View management
+View management ✓
+
+registrazione (dati)
