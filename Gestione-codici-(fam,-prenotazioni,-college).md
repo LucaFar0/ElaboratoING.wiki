@@ -1,0 +1,1 @@
+generare i codici univoci progressivi di prenotazioni, famiglie e college + (stanze) interrogando il DB prima di fare gli insert
